@@ -23,12 +23,14 @@ I am deeply passionate about developing Artificial Machine Intelligence and leve
 <!-- A data-driven personal website -->
 
 ### Recent News 🔥
-- [May 2025] Machine Learning Research Intern @ [Adobe FireFly](https://www.adobe.com/products/firefly.html)
-- [Sep. 2024] One first-author paper "[A Cat Is A Cat (Not A Dog!): Unraveling Information Mix-ups in Text-to-Image Encoders through Causal Analysis and Embedding Optimization](http://arxiv.org/abs/2410.00321)" got accepted at [NeurIPS'24](https://neurips.cc/)! Let's meet at Vancouver 🇨🇦
-- [Jun. 2024] I am excited to join the [SHI Labs](https://www.shi-labs.com/) as a Ph.D. student in Atlanta 🇺🇸
-- [Jun. 2024] Served as a reviewer for 6 papers submitted to NeurIPS'24
-- [Apr. 2024] One paper "[Artifact Does Matter! Low-artifact High-resolution Virtual Try-On via Diffusion-based Warp-and-Fuse Consistent Texture](https://basiclab.lab.nycu.edu.tw/assets/LA-VTON.pdf)" got the **Best Paper Runner-Up Award** at [CVPRW'24](https://sites.google.com/view/cvfad2024/home?authuser=0)! Welcome to chat with our team in Seattle 🇺🇸
+- [Aug. 25] One first-author paper "T2I-Copilot: A Training-Free Multi-Agent Text-to-Image System for Enhanced Prompt Interpretation and Interactive Generation" got accepted at ICCV'25! [[Paper](https://arxiv.org/pdf/2507.20536)] [[Code](https://github.com/SHI-Labs/T2I-Copilot)] 
+- [May. 25] Join the [Adobe FireFly](https://www.adobe.com/products/firefly.html) as a Machine Learning Research Intern in San Jose
+- [Sep. 24] One first-author paper "A Cat Is A Cat (Not A Dog!): Unraveling Information Mix-ups in Text-to-Image Encoders through Causal Analysis and Embedding Optimization" got accepted at NeurIPS'24! Let's meet at Vancouver 🇨🇦 [[Paper](https://arxiv.org/pdf/2410.00321)] [[Code](https://github.com/basiclab/Unraveling-Information-Mix-ups)] 
+- [Jun. 24] Join the [SHI Labs](https://www.shi-labs.com/) as a Ph.D. student in Atlanta 🇺🇸
+- [Apr. 24] One paper "[Artifact Does Matter! Low-artifact High-resolution Virtual Try-On via Diffusion-based Warp-and-Fuse Consistent Texture](https://basiclab.lab.nycu.edu.tw/assets/LA-VTON.pdf)" got the *Best Paper Runner-Up Award* at [CVPRW'24](https://sites.google.com/view/cvfad2024/home?authuser=0)! Welcome to chat with our team in Seattle 🇺🇸
 
+
+<!-- - [Jun. 2024] Served as a reviewer for 6 papers submitted to NeurIPS'24 -->
 <!-- - [Apr. 2024] Served as a reviewer for 4 papers submitted to ECCV'24 -->
 <!-- - [Mar. 2024] Served as a reviewer for [TMM](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6046) -->
 <!-- - [Mar. 2024] Served as an emergency reviewer for 3 papers submitted to ICME'24 -->
