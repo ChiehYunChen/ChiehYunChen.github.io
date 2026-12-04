@@ -10,19 +10,21 @@ redirect_from:
 
 <!-- I received the MS from the Institute of Electronics at National (Yang Ming) Chiao Tung University in 2021, advised by [Prof. Wen-Huang Cheng](https://www.csie.ntu.edu.tw/~wenhuang/) and [Prof. Hong-Han Shuai](https://basiclab.lab.nycu.edu.tw/) and BS from the Department of Electrophysics at National Chiao Tung University in 2020.  -->
 
-I am currently a Ph.D. student in Georgia Tech, advised by [Prof. Humphrey Shi](https://www.humphreyshi.com/), where I focus on user-centric tasks within Vision-related fields, i.e., agent, generative models. Previously, I earned my M.S. in 2021 and B.S. in 2020 from National Chiao Tung University, advised by [Prof. Wen-Huang Cheng](https://www.csie.ntu.edu.tw/~wenhuang/) and [Prof. Hong-Han Shuai](https://basiclab.lab.nycu.edu.tw/). Until 2023, my research focused on Image and Video Synthesis and Editing in Fashion, particularly Virtual Clothing Try-on.
+I am currently a Ph.D. student in Georgia Tech, advised by [Prof. Humphrey Shi](https://www.humphreyshi.com/), where I focus on user-centric tasks within Vision-related fields, i.e., agent, generative models. I am also a Research Intern at [NVIDIA Cosmos](https://research.nvidia.com/labs/cosmos-lab/cosmos3), working on world models for Physical AI. Previously, I earned my M.S. in 2021 and B.S. in 2020 from National Chiao Tung University, advised by [Prof. Wen-Huang Cheng](https://www.csie.ntu.edu.tw/~wenhuang/) and [Prof. Hong-Han Shuai](https://basiclab.lab.nycu.edu.tw/). Until 2023, my research focused on Image and Video Synthesis and Editing in Fashion, particularly Virtual Clothing Try-on.
 
 
 I am deeply passionate about developing Artificial Machine Intelligence and leveraging its transformative potential to build impactful, user-centric businesses.
 
-🤗 Feel free to contact me: 📩 [cychenisme@gmail.com](mailto:cychenisme@gmail.com). 
-<br>Let's have a (virtual) coffee chat about interesting topics.
 
 <!-- My works have been published in top-tier conferences and journals, including CVPR, ICCV, NeurIPS, ACMMM, TNNLS, and ACM CSUR. I have served as an invited reviewer for CVPR, ECCV, NeurIPS, IEEE TNNLS, IEEE TMM, IEEE TCSVT, and ACM ToMM. -->
 
 <!-- A data-driven personal website -->
 
 ### Recent News 🔥
+- [Jun. 26] "Cosmos 3: Omnimodal World Models for Physical AI" is released! [[Paper](https://arxiv.org/abs/2606.02800)] [[Project](https://research.nvidia.com/labs/cosmos-lab/cosmos3)] [[Code](https://github.com/nvidia/cosmos)]
+<!-- - [Feb. 26] Received the Google Gemini Academic Program Award ($10,000 Google Cloud credits) 🙏 -->
+- [Feb. 26] One first-author paper "MapReduce LoRA: Advancing the Pareto Front in Multi-Preference Optimization for Generative Models" got accepted at CVPR'26! [[Paper](https://arxiv.org/abs/2511.20629)] [[Code](https://github.com/SHI-Labs/MapReduce-LoRA)]
+- [Jan. 26] Join [NVIDIA Cosmos](https://research.nvidia.com/labs/cosmos-lab/cosmos3) as a Research Intern
 - [Aug. 25] One first-author paper "T2I-Copilot: A Training-Free Multi-Agent Text-to-Image System for Enhanced Prompt Interpretation and Interactive Generation" got accepted at ICCV'25! [[Paper](https://arxiv.org/pdf/2507.20536)] [[Code](https://github.com/SHI-Labs/T2I-Copilot)] 
 - [May. 25] Join the [Adobe FireFly](https://www.adobe.com/products/firefly.html) as a Machine Learning Research Intern in San Jose
 - [Sep. 24] One first-author paper "A Cat Is A Cat (Not A Dog!): Unraveling Information Mix-ups in Text-to-Image Encoders through Causal Analysis and Embedding Optimization" got accepted at NeurIPS'24! Let's meet at Vancouver 🇨🇦 [[Paper](https://arxiv.org/pdf/2410.00321)] [[Code](https://github.com/basiclab/Unraveling-Information-Mix-ups)] 
@@ -57,7 +59,23 @@ I am deeply passionate about developing Artificial Machine Intelligence and leve
 - [Jan. 2021] Served as a reviewer for [TMM](https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=6046) -->
 
 
+### Sponsors
+My research and startup have been supported by:
+
+<div class="fx-sponsors">
+  <a href="https://ai.google/" target="_blank" title="Google"><img src="../images/logo/sponsors/google.png" alt="Google"></a>
+  <a href="https://www.nvidia.com/" target="_blank" title="NVIDIA"><img src="../images/logo/NVIDIA_logo.png" alt="NVIDIA"></a>
+  <a href="https://www.adobe.com/" target="_blank" title="Adobe"><img src="../images/logo/Adb_logo.png" alt="Adobe"></a>
+  <a href="https://www.gatech.edu/" target="_blank" title="Georgia Institute of Technology"><img src="../images/logo/sponsors/gatech.png" alt="Georgia Tech"></a>
+  <a href="https://www.buffalo.edu/ai4exceptionaled/about-us.html" target="_blank" title="NSF AI Institute for Exceptional Education"><img src="../images/logo/sponsors/nsf.png" alt="U.S. National Science Foundation (NSF)"></a>
+  <a href="https://www.nstc.gov.tw/?l=en" target="_blank" title="Ministry of Science and Technology, Taiwan"><img src="../images/logo/sponsors/most.png" alt="Ministry of Science and Technology (MOST), Taiwan"></a>
+  <a href="https://epoch.org.tw/en/" target="_blank" title="Epoch Foundation"><img src="../images/logo/epoch_logo.png" alt="Epoch Foundation"></a>
+  <a href="https://garageplus.asia/en/" target="_blank" title="Garage+"><img src="../images/logo/sponsors/garageplus.png" alt="Garage+"></a>
+</div>
+
+<!-- Awards section hidden in favor of Sponsors; kept here for reference.
 ### Awards
+- **[Research] Gemini Academic Program Award ($10,000 Google Cloud credits)**, Google, 2026
 - **[Research] NeurIPS Scholar Award**, 2024
 - **[Research] ICCV Diversity, Equity & Inclusion Award** with travel grant and free registration, 2023
 - **[Startup] Excellent Award ($1,950)**, Mobilehero Networked Future Challenge, 2022
@@ -76,6 +94,7 @@ I am deeply passionate about developing Artificial Machine Intelligence and leve
 - **[Research] The 1<sup>st</sup> Place Award** in the Image-based Multi-pose Virtual Try-on Challenge of the 4<sup>th</sup> Look Into Person (LIP) Challenge in IEEE Conference on Computer Vision and Pattern Recognition (CVPR), 2020  [[Oral Video](https://www.youtube.com/watch?v=zloK9g6RvYk)]
 - **[Research] College Student Research Creativity Award ($2,200)**, Ministry of Science and Technology (MOST), 2020
 - **[Research] Best Paper Award** in IPPR Conference on Computer Vision, Graphics, and Image Processing (CVGIP), 2019
+-->
 
 ### Work Experience
 
@@ -95,12 +114,25 @@ I am deeply passionate about developing Artificial Machine Intelligence and leve
 <table style="width: 100%; border-collapse: collapse; border: 0;">
   <tr>
     <td style="width: 18%; border: 0px solid black; padding: 3px;">
+      <img src="../images/logo/NVIDIA_logo.png" alt="nvidia_logo">
+    </td>
+    <td style="border: 0px solid black; padding: 8px;"><strong style="font-size: 18px;">Research Intern</strong>
+    <br><span style="font-size: 16px;">
+    <a href="https://research.nvidia.com/labs/cosmos-lab/cosmos3" target="_blank">NVIDIA Cosmos</a> in Santa Clara 🇺🇸</span>
+    <br><span style="font-size: 14px;">Jan. 2026 - Present</span>
+    </td>
+  </tr>
+</table>
+
+<table style="width: 100%; border-collapse: collapse; border: 0;">
+  <tr>
+    <td style="width: 18%; border: 0px solid black; padding: 3px;">
       <img src="../images/logo/Adb_logo.png" alt="adobe_logo">
     </td>
     <td style="border: 0px solid black; padding: 8px;"><strong style="font-size: 18px;">Machine Learning Research Intern</strong>
     <br><span style="font-size: 16px;">
     <a href="https://www.adobe.com/products/firefly.html" target="_blank">Adobe Firefly</a> in San Jose 🇺🇸</span>
-    <br><span style="font-size: 14px;">May 2025 - Present</span>
+    <br><span style="font-size: 14px;">May 2025 - Nov. 2025</span>
     </td>
   </tr>
 </table>

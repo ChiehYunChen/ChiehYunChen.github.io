@@ -10,6 +10,49 @@ author_profile: true
 <table style="width: 100%; border-collapse: collapse; border: 0;">
   <tr>
     <td style="width: 40%; border: 0px solid black; padding: 8px;">
+      <video src="../images/publications/Cosmos3_teaser.mp4" poster="../images/publications/Cosmos3_poster.jpg" autoplay muted loop playsinline style="width:100%;" aria-label="Cosmos 3 teaser"></video>
+    </td>
+    <td style="border: 0px solid black; padding: 8px;"><strong style="font-size: 20px;">Cosmos 3: Omnimodal World Models for Physical AI</strong>
+    <br><span style="font-size: 16px;">NVIDIA (incl. <strong>Chieh-Yun Chen</strong>)</span> 
+    <br><span style="font-size: 14px;"><em>arXiv preprint, 2026 </em></span>
+    <br> <a href="https://arxiv.org/abs/2606.02800" target="_blank">Paper</a> | 
+      <a href="https://research.nvidia.com/labs/cosmos-lab/cosmos3" target="_blank">Project</a> | 
+      <a href="https://github.com/nvidia/cosmos" target="_blank">Code</a>
+    </td>
+  </tr>
+</table>
+
+<table style="width: 100%; border-collapse: collapse; border: 0;">
+  <tr>
+    <td style="width: 40%; border: 0px solid black; padding: 8px;">
+      <img src="../images/publications/MapReduce-LoRA_teaser.png" alt="MapReduce-LoRA">
+    </td>
+    <td style="border: 0px solid black; padding: 8px;"><strong style="font-size: 20px;">MapReduce LoRA: Advancing the Pareto Front in Multi-Preference Optimization for Generative Models</strong>
+    <br><span style="font-size: 16px;"><strong>Chieh-Yun Chen</strong>, Zhonghao Wang, Qi Chen, Zhifan Ye, Min Shi, Yue Zhao, Yinan Zhao, Hui Qu, Wei-An Lin, Yiru Shen, Ajinkya Kale, Irfan Essa, and Humphrey Shi</span> 
+    <br><span style="font-size: 14px;"><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2026 </em></span>
+    <br> <a href="https://arxiv.org/abs/2511.20629" target="_blank">Paper</a> | 
+      <a href="https://github.com/SHI-Labs/MapReduce-LoRA" target="_blank">Code</a>
+    </td>
+  </tr>
+</table>
+
+<table style="width: 100%; border-collapse: collapse; border: 0;">
+  <tr>
+    <td style="width: 40%; border: 0px solid black; padding: 8px;">
+      <img src="../images/publications/T2I-Copilot_teaser.jpg" alt="T2I-Copilot">
+    </td>
+    <td style="border: 0px solid black; padding: 8px;"><strong style="font-size: 20px;">T2I-Copilot: A Training-Free Multi-Agent Text-to-Image System for Enhanced Prompt Interpretation and Interactive Generation</strong>
+    <br><span style="font-size: 16px;"><strong>Chieh-Yun Chen</strong>, Min Shi, Gong Zhang, and Humphrey Shi</span> 
+    <br><span style="font-size: 14px;"><em>International Conference on Computer Vision (ICCV), 2025 </em></span>
+    <br> <a href="https://arxiv.org/abs/2507.20536" target="_blank">Paper</a> | 
+      <a href="https://github.com/SHI-Labs/T2I-Copilot" target="_blank">Code</a>
+    </td>
+  </tr>
+</table>
+
+<table style="width: 100%; border-collapse: collapse; border: 0;">
+  <tr>
+    <td style="width: 40%; border: 0px solid black; padding: 8px;">
       <img src="../images/publications/TEBOpt_arc.png" alt="TEBOpt">
     </td>
     <td style="border: 0px solid black; padding: 8px;"><strong style="font-size: 20px;">A Cat Is A Cat (Not A Dog!): Unraveling Information Mix-ups in Text-to-Image Encoders through Causal Analysis and Embedding Optimization</strong>
@@ -46,7 +89,7 @@ author_profile: true
     </td>
     <td style="border: 0px solid black; padding: 8px;"><strong style="font-size: 20px;">Size Does Matter: Size-aware Virtual Try-on via Clothing-oriented Transformation Try-on Network</strong>
     <br><span style="font-size: 16px;"><strong>*Chieh-Yun Chen</strong>, *Yi-Chung Chen, Hong-Han Shuai, and Wen-Huang Cheng (*Equal contribution) </span>
-    <br><span style="font-size: 14px;"><em>International Comference on Computer Vision (ICCV), 2023 </em></span>
+    <br><span style="font-size: 14px;"><em>International Conference on Computer Vision (ICCV), 2023 </em></span>
     <br> <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Chen_Size_Does_Matter_Size-aware_Virtual_Try-on_via_Clothing-oriented_Transformation_Try-on_ICCV_2023_paper.pdf" target="_blank">Paper</a> | 
       <a href="https://github.com/cotton6/COTTON-size-does-matter" target="_blank">Code</a> | 
       <a href="https://drive.google.com/file/d/1Q0akJasw3Z3O-4YECa-4GkUs-A-pv9pr/view?usp=sharing" target="_blank">Poster</a>
@@ -62,7 +105,7 @@ author_profile: true
     </td>
     <td style="border: 0px solid black; padding: 8px;"><strong style="font-size: 20px;">FashionMirror: Co-attention Feature-remapping Virtual Try-on with Sequential Template Poses</strong>
     <br><span style="font-size: 16px;"><strong>Chieh-Yun Chen</strong>, Ling Lo, Pin-Jui Huang, Hong-Han Shuai, and Wen-Huang Cheng </span>
-    <br><span style="font-size: 14px;"><em>International Comference on Computer Vision (ICCV), 2021 | Oral, oral acceptance rate=3% </em></span>
+    <br><span style="font-size: 14px;"><em>International Conference on Computer Vision (ICCV), 2021 | Oral, oral acceptance rate=3% </em></span>
     <br> <a href="https://openaccess.thecvf.com/content/ICCV2021/papers/Chen_FashionMirror_Co-Attention_Feature-Remapping_Virtual_Try-On_With_Sequential_Template_Poses_ICCV_2021_paper.pdf" target="_blank">Paper</a> | <a href="https://openaccess.thecvf.com/content/ICCV2021/supplemental/Chen_FashionMirror_Co-Attention_Feature-Remapping_ICCV_2021_supplemental.pdf" target="_blank">Supplements</a> | 
       <a href="https://youtu.be/1qPQWZmUbow" target="_blank">Oral Video</a> | <a href="https://drive.google.com/file/d/1Vu8Zjep70aUS9eaUveDyuXK9o-N5dAzn/view?usp=sharing" target="_blank">Poster</a> | 
       <a href="https://github.com/FashionMirror/FashionMirror" target="_blank">Demo</a>
